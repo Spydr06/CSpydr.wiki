@@ -1,6 +1,6 @@
 # 5 - The Lanugage
 
-### 4.1 - Lexical Conventions
+### 5.1 - Lexical Conventions
 
 CSpydr is free-from, meaning that spaces and comments are ignored, except in strings, in characters and as delimiters between tokens. Spaces are recognized as whitespaces, carriage returns and tabs. Only ASCII characters are accepted.
 
@@ -66,5 +66,5 @@ An integer constant can be written as decimal, hexadecimal, binary or octal. Flo
 
 Comments can be either single-line or blocks. Single-line comments are denoted by a hashtag `#` and include the rest of the line, while block comments are denoted by `#[` and go on until `]#`.
 
-### 4.2 - Variables, Members and Arguments
+### 5.2 - Variables, Members and Arguments
 
