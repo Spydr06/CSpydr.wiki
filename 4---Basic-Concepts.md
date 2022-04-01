@@ -1,6 +1,6 @@
 # 4 - Basic Concepts
 
-### 3.1 - Types and Values
+### 4.1 - Types and Values
 
 CSpydr is statically types. This means, that variables, function and parameters have their own type declared by the programmer. The compiler automatically resolves type inference and implicit casts, when possible, and shows an error when a cast -implicit or not- is invalid. By default, CSpydr has the following types:
 
@@ -25,7 +25,7 @@ CSpydr is statically types. This means, that variables, function and parameters 
 
 These types can be put into three different Categories: **integer**, **floating-point** and **void**. The compiler can convert between types of the same category without problems. Else, there will be errors and/or warnings. Sometimes, data can be lost though, e.g. converting from i64 to i8.
 
-### 3.2 - Type Modifiers
+### 4.2 - Type Modifiers
 
 The basic types can be modified using type modifiers. CSpydr has six type modifiers:
 
