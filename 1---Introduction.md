@@ -12,8 +12,8 @@ some bindings to e.g.: libc, curl, glfw.
 
 This documentation is by far not complete and - exactly as CSpydr - still under heavy development.
 Contributions to the source code and documentation are very welcome!
-Feel free to contact me (Spydr06) or post in the official subreddit (r/cspydr)[https://www.reddit.com/r/cspydr]
+Feel free to contact me (Spydr06) or post in the official subreddit [r/cspydr](https://www.reddit.com/r/cspydr)
 
 -----
 
-Next: (2 - Installation)[https://github.com/Spydr06/CSpydr/wiki/2---Installation]
+Next: [2 - Installation](https://github.com/Spydr06/CSpydr/wiki/2---Installation)
