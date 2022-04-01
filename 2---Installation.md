@@ -24,4 +24,4 @@ make install
 
 ------
 
-Next: ...
+Next: [3 - Hello World](https://github.com/Spydr06/CSpydr/wiki/3---Hello-World)
