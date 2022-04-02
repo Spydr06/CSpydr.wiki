@@ -40,4 +40,4 @@ The basic types can be modified using type modifiers. CSpydr has six type modifi
 
 --------
 
-Next: ....
+Next: [5 - The Language](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#5---the-lanugage)
