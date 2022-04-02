@@ -17,3 +17,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[5.1 - Lexical Conventions](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#51---lexical-conventions)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[5.2 - Variables, Members and Arguments](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#52---variables-members-and-arguments)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[5.3 - Statements](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#53---statements)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.1 - Blocks](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#531---blocks)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.2 - Loops](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#532---loops)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.3 - Control Flow](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#533---control-flow)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.4 - Expression Statements](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#534---expression-statements)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.5 - Variable Declarations](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#535---variable-declarations)
+
+&nbsp;&nbsp;&nbsp;&nbsp;[5.4 - Expressions]()
