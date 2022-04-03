@@ -38,6 +38,10 @@ The basic types can be modified using type modifiers. CSpydr has six type modifi
 | [] | Integer/Array | `i32[]` `char[]` | VLAs (**V**ariable **L**ength **A**rrays) can be either a pointer or an implicitly-sized array to a base type depending on the context
 | typeof | * | `typeof x` | the typeof "type" is not a type of its own, it "returns" the type of the right expression
 
+## 4.3 - Truthiness
+
+Truthiness is the property of a value to be treated as `true` or `false`. Values equal to `0`, `nil` or `'\0'` are false. All other values (non-null values) are true. Truthiness plays a major role in control flow and other parts of programs and is a code feature of most programming languages.
+
 --------
 
 Next: [5 - The Language](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#5---the-lanugage)
