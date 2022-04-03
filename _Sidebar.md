@@ -12,6 +12,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;[4.2 - Type Modifiers](https://github.com/Spydr06/CSpydr/wiki/4---Basic-Concepts#42---type-modifiers)
 
+&nbsp;&nbsp;&nbsp;&nbsp;[4.3 - Truthiness](https://github.com/Spydr06/CSpydr/wiki/4---Basic-Concepts#43---truthiness)
+
 [5 - The Language](https://github.com/Spydr06/CSpydr/wiki/5---The-Language)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[5.1 - Lexical Conventions](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#51---lexical-conventions)
