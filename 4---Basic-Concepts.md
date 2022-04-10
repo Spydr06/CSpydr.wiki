@@ -42,6 +42,20 @@ The basic types can be modified using type modifiers. CSpydr has six type modifi
 
 Truthiness is the property of a value to be treated as `true` or `false`. Values equal to `0`, `nil` or `'\0'` are false. All other values (non-null values) are true. Truthiness plays a major role in control flow and other parts of programs and is a code feature of most programming languages.
 
+## 4.4 - Naming conventions
+
+CSpydr has no pre-defined naming conventions as Rust, for example. Following are the naming conventions I used for developing CSpydr, which I advise you to follow to keep the Code clean:
+
+**`PascalCase`**: Used for *type definitions*.
+<br/>
+**`snake_case`**: Used for *functions, variables, function arguments* and *namespaces*.
+<br/>
+**`UPPER_SNAKE_CASE`**: Used for *enum members, constants* and *macros*.
+<br/>
+Identifiers starting with **`__`** (two underscores) are meant for internal use and should not be accessed by the user (although they can).
+<br/>
+>  ***Note:** Identifiers starting with **`__csp_`** should not be used as they are reserved for internal functions of the C transpiler.*
+
 --------
 
 Next: [5 - The Language](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#5---the-lanugage)
