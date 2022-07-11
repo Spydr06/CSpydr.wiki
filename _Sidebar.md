@@ -1,8 +1,20 @@
 [Home](https://github.com/Spydr06/CSpydr/wiki)
 
-**[1 - Introduction](https://github.com/Spydr06/CSpydr/wiki/1---Introduction)**
+[1 - Introduction](https://github.com/Spydr06/CSpydr/wiki/1---Introduction)
 
 **[2 - Installation](https://github.com/Spydr06/CSpydr/wiki/2---Installation)**
+
+&nbsp;&nbsp;&nbsp;&nbsp;[2.1 - Compatibility](https://github.com/Spydr06/CSpydr/wiki/2---Installation#21---compatibility)</pre>
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.2 - Obtaining CSpydr](https://github.com/Spydr06/CSpydr/wiki/2---Installation#22---obtaining-cspydr)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.3 - Dependencies](https://github.com/Spydr06/CSpydr/wiki/2---Installation#23---dependencies)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.4 - Building](https://github.com/Spydr06/CSpydr/wiki/2---Installation#24---building)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.5 - Installation](https://github.com/Spydr06/CSpydr/wiki/2---Installation#25---installation)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[2.6 - Usage](https://github.com/Spydr06/CSpydr/wiki/2---Installation#26---usage)
 
 **[3 - Hello World](https://github.com/spydr06/cspydr/wiki/3---Hello-World)**
 
