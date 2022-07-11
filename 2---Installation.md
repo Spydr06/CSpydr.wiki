@@ -1,3 +1,5 @@
+# 2 - Installation
+
 Building and installation is done via CMake from source.
 
 ### 2.1 - Compatibility
