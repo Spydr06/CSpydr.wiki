@@ -44,7 +44,7 @@ Truthiness is the property of a value to be treated as `true` or `false`. Values
 
 ## 4.4 - Naming conventions
 
-CSpydr has no pre-defined naming conventions as Rust, for example. Following are the naming conventions I used for developing CSpydr, which I advise you to follow to keep the Code clean:
+CSpydr has no pre-defined naming conventions as Rust, for example. These are the naming conventions I used for developing CSpydr, which I advise you to follow to keep the code clean:
 
 **`PascalCase`**: Used for *type definitions*.
 <br/>
