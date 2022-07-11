@@ -1,6 +1,6 @@
 Building and installation is done via CMake from source.
 
-### 1.1 Compatibility
+### 1.1 - Compatibility
 
 - [x] Linux
 - [ ] Windows *(in progress)*
@@ -19,14 +19,14 @@ Building and installation is done via CMake from source.
 **Supported Assemblers and Linkers:**
 - [x] GNU `as` and `ld`
 
-### Obtaining CSpydr
+### 1.2 - Obtaining CSpydr
 
 CSpydr can be obtained by simply cloning this repository or dowloading the `.zip` file on [GitHub](https://github.com/spydr06/cspydr.git)
 ```console
 $ git clone https://github.com/spydr06/cspydr.git --recursive
 ```
 
-### Dependencies
+### 1.3 - Dependencies
 
 CSpydr depends on the following libraries. They need to be installed on your computer for CSpydr to successfully build. Be sure to also install the corresponding `-dev` or `-devel` of library packages for header files if needed.
 
@@ -41,7 +41,7 @@ CSpydr depends on the following libraries. They need to be installed on your com
 - `ld` (GNU linker (part of the `binutils` package))
 - `llvm-config` **(optional)**
 
-### Building
+### 1.4 - Building
 Building CSpydr is done via CMake using the following commands (after cloning this repository):
 
 ```console
@@ -59,7 +59,7 @@ $ make
 > 
 > Builds without llvm will not rely on `llvm` and `llvm-config`
 
-### Installation
+### 1.5 - Installation
 
 Global installation is necessary, because of the compiler needing the standard library to be present at `/usr/share/cspydr/std`.
 To install CSpydr with all of its components (cspc - The CSpydr Compiler and the CSpydr Standard Library), enter this command (needs root privileges):
@@ -71,7 +71,7 @@ Alternatively, you can specify the path of the std library with the `-p` or `--s
 $ cspc <your build command> -p ./src/std
 ```
 
-### Usage
+### 1.6 - Usage
 
 To compile a CSpydr program use the following command:
 ```console
