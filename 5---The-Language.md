@@ -16,7 +16,7 @@ ret       match  type   struct  union
 enum      import const  extern  macro
 namespace sizeof typeof alignof break
 continue  noop   len    asm     using
-with
+with      do     unless
 ```
 
 **Symbols:**
