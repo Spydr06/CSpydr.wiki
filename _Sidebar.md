@@ -36,7 +36,7 @@
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[5.3 - Statements](./5---The-Language#53---statements)
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;└>&nbsp;[5.3.1 - Blocks](./5---The-Language#531---blocks)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.1 - Blocks](./5---The-Language#531---blocks)
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.2 - Loops](./5---The-Language#532---loops)
 <br/>
@@ -45,9 +45,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.4 - Expression Statements](./5---The-Language#534---expression-statements)
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.5 - Variable Declarations](./5---The-Language#535---variable-declarations)
-
-&nbsp;&nbsp;&nbsp;&nbsp;[5.4 - Expressions]()
-
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[5.4 - Expressions](./5---The-Language.md#54---expressions)
+<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.1 - Operator Precedence](./5---The-Language.md#541---operator-precedence)
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.2 - Binary Operators](./5---The-Language.md#542---binary-operators)
