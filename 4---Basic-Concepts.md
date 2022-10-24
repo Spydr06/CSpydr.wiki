@@ -58,4 +58,4 @@ Identifiers starting with **`__`** (two underscores) are meant for internal use 
 
 --------
 
-Next: [5 - The Language](https://github.com/Spydr06/CSpydr/wiki/5---The-Language#5---the-lanugage)
+Next: [5 - The Language](./5---the-lanugage)

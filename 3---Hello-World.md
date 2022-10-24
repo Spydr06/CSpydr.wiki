@@ -29,7 +29,7 @@ As you can see, the syntax is quite like Rust, while the semantics work like C.
 `}` At the end, we still need to close the block statement.
 
 ### Running the program
-(This assumes, you have CSpydr correctly installed; see [2 - Installation](https://github.com/Spydr06/CSpydr/wiki/2---Installation) for help.)
+(This assumes, you have CSpydr correctly installed; see [2 - Installation](./2---Installation) for help.)
 
 ```
 user@host:/some/directory $ cspc run helloworld.csp <-- your file
@@ -47,4 +47,4 @@ The Hello World example and others can be found in the `examples/` directory of 
 
 -----
 
-Next: ...
+Next: [4 - Basic Concepts](./3---Basic-Concepts)

@@ -16,4 +16,4 @@ Feel free to contact me (Spydr06) or post in the official subreddit [r/cspydr](h
 
 -----
 
-Next: [2 - Installation](https://github.com/Spydr06/CSpydr/wiki/2---Installation)
+Next: [2 - Installation](./2---Installation)

@@ -111,6 +111,14 @@ Blocks group multiple statements together while also creating a new scope for va
 }
 ```
 
+Blocks can contain `using` statements, which can pull functions and variables from a given namespace into the current scope, making function names more precise.
+
+```py
+using std::io;
+puts("..."); # we can now use puts() defined in std::io, rather than std::io::puts()
+```
+
+
 #### 5.3.2 - Loops
 
 CSpydr has three loop types: `loop` for an endless loop, `while` for loops with a single exit condition and `for`-loops for more complex loop behaviours.
@@ -139,11 +147,22 @@ for init; condition; counter; {
 The `init`-statement gets run once at the beginning, whereas `counter` after every iteration.
 The loop iterates, as long as `condition` is true (not 0).
 
+**do-while:**
+
+The do-while loop is semanthically equivalent to C's `do {} while();`. It executes the `do`-block first and repeats it until `condition` is false.
+
+```rust
+do {
+
+} while condition;
+```
+
+
 #### 5.3.3 - Control Flow
 
 CSpydr offers the following control statements:
 ```
-if   match   ret   break   continue   using   with   asm
+if   match   ret   break   continue   with   asm    defer    do-unless    do-while
 ``` 
 These statements can change the flow of programs, create new branches or merge them. Statements, that don't end in `}` require a semicolon `;` after them.
 
@@ -157,6 +176,16 @@ if condition {
 else {
     # if condition is 0, execute this (not necessary)
 }
+```
+
+**do-unless:**
+
+The do-unless provides a reversed-order notation compared to the if-statement. It is generally used for early returning out of functions and follows this scheme:
+
+```ruby
+do {
+    # do this unless "condition" is true
+} unless condition;
 ```
 
 **match:**
@@ -194,15 +223,6 @@ The continue-statement starts the next loop iteration immediately.
 continue;
 ```
 
-**using:**
-
-The using-statement does not change control flow. Rather, it can pull functions and variables from a given namespace into the current scope, making function names more precise.
-
-```py
-using std::io;
-puts("..."); # we can now use puts() defined in std::io, rather than std::io::puts()
-```
-
 **with:**
 
 The with-statement can be used in conjunction with IO types for easy error handling and memory management. It assigns a given value to a given value, checking if the value is not 0. Finally, it executes a predefined function for freeing memory or similar. The exit-function for a given type can be set using the `exit_fn` compiler directive: `[exit_fn("your_exit_function": your_type)]`. Exactly as if-statements, the with-statement can be followed by `else`, executed if the variable assignment was not successful.
@@ -224,6 +244,22 @@ The asm-statement can inject inline x86_64-bit GNU Assembly. This statement is m
 asm "mov %rax, " foo;
 ```
 
+**defer:**
+
+The defer-statement moves code written in it's body to the back of the current block.
+
+> Currently, this is only done at compile-time, so it won't respect loops or any other control flow.
+
+```
+{
+    defer {
+        # move statements in here to the end of the surrounding block statement.
+        std::io::printf("A")
+    }
+    std::io::printf("B")
+}
+```
+
 #### 5.3.4 - Expression Statements
 
 Some expressions can be used like statements. The expressions include:
@@ -243,3 +279,4 @@ let z: &char;
 ```
 
 ### 5.4 - Expressions
+
