@@ -280,3 +280,40 @@ let z: &char;
 
 ### 5.4 - Expressions
 
+CSpydr features many expressions. Expressions are used to fetch, evaluate, modify and store data. They behave mostly like mathematical operators.
+
+#### 5.4.1 - Operator Precedence
+
+Operator precedence is the ability of an operator to pull it's operands towards it, making it execute after operators with lower precedence.
+The precedence decides the order, in which operations are executed.
+
+CSpydr has the following precedence table: (the higher the precedence, the latter the operator is executed!)
+
+| Precedence | Operator | Name       |
+|------------|----------|------------|
+| 1          | `=`      | Assignment
+| 2          | `\|>`    | Pipe
+| 3          | `\|\|`   | Logical OR
+| 4          | `&&`     | Logical AND
+| 5          | ` `ident` ` | Infix function call
+| 6          | `:`      | Type cast
+| 7          | `\|`      | Bitwise OR
+| 8          | `^`      | Bitwise XOR
+| 9          | `&`      | Bitwise AND
+| 10         | `==`     | Equals
+| 11         | `<`, `<=` | Less than (or equals)
+| 12         | `>`, `>=` | Greater than (or equals)
+| 13         | `<<`, `>>` | Left & Right Bitshift
+| 14         | `+`, `-` | Plus, Minus
+| 15         | `*`, `/` | Multiplication, Division
+| 16         | `%`      | Modulo
+| 17         | `-` (unary), `~` (unary), `&` (unary), `*` (unary) | (unary) Minus, Bitwise Negation, Reference, Dereference 
+| 18         | `²`      | Power
+| 19         | `--`, `++` | Increment, Decrement
+| 20         | `alignof`, `sizeof`, `typeof` | Align of, Size of, Type of
+| 21         | `foo()`  | Function call
+| 22         | `foo[x]` | Index
+| 23         | `foo.bar` | Member
+
+#### 5.4.2 - Binary Operators
+

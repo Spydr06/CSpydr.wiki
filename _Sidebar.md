@@ -47,3 +47,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.3.5 - Variable Declarations](./5---The-Language#535---variable-declarations)
 
 &nbsp;&nbsp;&nbsp;&nbsp;[5.4 - Expressions]()
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.1 - Operator Precedence](./5---The-Language.md#541---operator-precedence)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.2 - Binary Operators](./5---The-Language.md#542---binary-operators)
