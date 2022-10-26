@@ -371,23 +371,23 @@ Struct literals provide an easy way of initializing structs. They come in two fl
 <br/>
 Explicitly-typed struct literals are used to create variables on a known type. It Allows better type checking and is generally preferred over the second type.
 
-    ```
-    type X: struct {
-        a: i32, b: i32, c: i32
-    }
+```
+type X: struct {
+    a: i32, b: i32, c: i32
+}
 
-    X::{2, 3.3, 4} # represents value of struct `X`, whose members are three integers.
-                   # The second argument will be casted accordingly.
-    ```
+X::{2, 3.3, 4} # represents value of struct `X`, whose members are three integers.
+               # The second argument will be casted accordingly.
+````
 
-2. Implicitly-typed:
+1. Implicitly-typed:
 <br/>
 Implicitly-typed struct literals are used to create structs which don't have a typedef'ed alias. They are generally discouraged because of their worse readability and unsafer type handling.
     
-    ```
-    {2, 3.3, 4} # represents a value of an anonymous struct with two integer and one float-typed members.
-                # The second argument will not be casted to `i32`!
-    ```
+```
+{2, 3.3, 4} # represents a value of an anonymous struct with two integer and one float-typed members.
+            # The second argument will not be casted to `i32`!
+```
 
 #### 5.4.2 - Operator Precedence
 
