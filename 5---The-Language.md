@@ -45,9 +45,9 @@ Character literals are delimited by single quotes (`'`) and can only contain one
 | \r                 | Carriage return       |
 | \t                 | Horizontal Tab        |
 | \v                 | Vertical Tab          |
-| \\\'                 | Single Quote        |
-| \\\"                 | Double Quote        |
-| \\\                 | Backslash            |
+| \\\'               | Single Quote          |
+| \\\"               | Double Quote          |
+| \\\                | Backslash             |
 | \0                 | Null character        |
 
 **Numbers:**
@@ -280,9 +280,116 @@ let z: &char;
 
 ### 5.4 - Expressions
 
-CSpydr features many expressions. Expressions are used to fetch, evaluate, modify and store data. They behave mostly like mathematical operators.
+CSpydr features many expressions. Expressions are used to fetch, evaluate, modify and store data. They mostly behave like mathematical operators, variables and constants.
 
-#### 5.4.1 - Operator Precedence
+#### 5.4.1 - Literals
+
+Literals form the most basic expressions of CSpydr. 
+They represent constant values for their type.
+
+**boolean literals:**
+
+Boolean literals are the simplest kind of CSpydr's literals: 
+They represent a value of type `bool` (1-byte integer) and can either be
+
+```rb
+true # 1
+```
+
+or
+
+```rb
+false # 0
+```
+
+**integer and float literals:**
+
+Integer and float literals represent constant (non-changing) number values in code. Here are some valid examples:
+
+```py
+# integer literals
+99   1        1_000_000 
+0xff 0xabcdef 0x3d
+0o77 0o7234   0o0
+0b11 0b10010  0b11011
+
+# float literals:
+1.2  3.1415  1_234.567
+```
+
+Integer literals have the default type of `i32`, float literals `f32`. To use these literals with other types, use type casting:
+
+```rust
+(0xff: u8)
+(3.1415: f64)
+```
+
+**character literals:**
+
+Character literals are a special form of integer literals, representing a single `char` (1-byte integer) value in a more readable, ASCII-decoded form.
+
+Character literals are delimited by `'` and can contain [escape codes](#51---lexical-conventions).
+
+```py
+'a' # ASCII "a" value (decimal value 97)
+'A' # "A" (decimal 65)
+'0' # "0" (decimal 48, NOT 0)
+'\n' # new-line character using an escape code
+```
+
+**string literals:**
+
+String literals represent an *immutable* array of characters in ASCII-decoded form. They are delimited by `"` and can contain [escape codes](#51---lexical-conventions) as well. 
+
+The last character, `'\n'` (null-character) is appended implicitly.
+The length of string values can be calculated using the `len` operator.
+
+```py
+"hello" # simple string literal with length 6 (5 letters + 1 null character)
+"first line\nsecond line" # longer string with a line break using escape-codes
+```
+
+**nil literal:**
+
+The `nil` literal represents a pointer to address 0, indicating a non-existant or missing value. It has the type `&void`.
+
+**array literals:**
+
+Array literals provide an easy way of initializing arrays. The array type is inferred corresponding to its first element. All following elements will be casted to this type.
+
+> ***Note:** Array literals represent CSpydr-style arrays, not C-like arrays!*
+
+```py
+[0, 1, 2, 3, 5.5] # represents an array of type i32[5]. The last value `5.5` will be casted to an integer.
+```
+
+**struct literals:**
+
+Struct literals provide an easy way of initializing structs. They come in two flavours:
+
+1. Explicitly-typed:
+<br/>
+Explicitly-typed struct literals are used to create variables on a known type. It Allows better type checking and is generally preferred over the second type.
+
+    ```
+    type X: struct {
+        a: i32, b: i32, c: i32
+    }
+
+    X::{2, 3.3, 4} # represents value of struct `X`, whose members are three integers.
+                   # The second argument will be casted accordingly.
+    ```
+
+2. Implicitly-typed:
+<br/>
+Implicitly-typed struct literals are used to create structs which don't have a typedef'ed alias. They are generally discouraged because of their worse readability and unsafer type handling.
+    
+    ```
+    {2, 3.3, 4} # represents a value of an anonymous struct with two integer and one float-typed members.
+                # The second argument will not be casted to `i32`!
+    ```
+
+#### 5.4.2 - Operator Precedence
 
 Operator precedence is the ability of an operator to pull it's operands towards it, making it execute after operators with lower precedence.
 The precedence decides the order, in which operations are executed.
@@ -315,5 +422,62 @@ CSpydr has the following precedence table: (the higher the precedence, the latte
 | 22         | `foo[x]` | Index
 | 23         | `foo.bar` | Member
 
-#### 5.4.2 - Binary Operators
+#### 5.4.3 - Infix Operators
+
+A binary expression contains two operands separated by one operator.
+
+All binary operators have left-to-right associativity, but not all binary operators have the same precedence. See the precedence table above for more information. 
+
+```py
+a + b # addition
+a - b # subtraction
+a * b # multiplication
+a / b # division
+a % b # modulo
+a == b # equality
+a != b # inequality
+a > b, a >= b # greater than (or equal)
+a < b, a <= b # less than (or equal)
+a && b # logical AND
+a || b # logical OR
+a << b, a >> b # bit shift (left/right)
+a & b # bitwise AND
+a ^ b # bitwise XOR
+a | b # bitwise OR
+a = b # assignment
+```
+
+CSpydr's binary operators are divisible into four groups:
+1. The **mathematical** operators  `+`, `-`, `*`, `/`, `%` work on numbers of any type (except `%` only on int). These operators are used in mathematical equations and calculations.
+2. The **logical** operators `==`, `!=`, `>`, `>=`, `<`, `<=`, `&&` and `||` are used to compare two values to each other: they return `true`, if the values match together with the operator and `false` otherwise.
+3. The **bitwise** operators `<<`, `>>`, `&`, `|` and `^` allow to modify individual bits of integer values. See [Bitwise operation (Wikipedia)](https://en.wikipedia.org/wiki/Bitwise_operation) for more information.
+4. The assignment (`=`) operator sets value of the left operand to the value of the right argument.
+
+#### 5.4.4 - Unary Operators
+
+Unary operators contain one argument **after** the operator.
+
+```py
+-a # negation
+!a # logical NOT
+~a # bitwise NOT
+&a # reference operator
+*a # dereference operator
+```
+
+1. The negation (`-`) operator is meant to be used on integers and floats and makes positive values negative and negative values positive.
+2. The logical not (`!`) operator returns `false` if the argument is truthy and `true` of the argument is falsy.
+3. The bitwise not (`~`) operator turns all binary bits of the argument around. An integer like `0b01101011` gets converted to `0b10010100`.
+4. The memory operators `&` and `*` are used to get the memory address of a value or get the value of an address (pointer).
+
+#### 5.4.5 - Postfix Operators
+
+Postfix operators contain one argument **before** the operator.
+
+```py
+a++ # increment
+a-- # decrement
+```
+
+The only two postfix operators are increment/decrement, which increment or decrement a given value by `1`, while returning the value before. These operators are commonly used in loops and other repeating code structures.
 

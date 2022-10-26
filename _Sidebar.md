@@ -48,6 +48,13 @@
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[5.4 - Expressions](./5---The-Language.md#54---expressions)
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.1 - Operator Precedence](./5---The-Language.md#541---operator-precedence)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.1 - Literals](./5---The-Language.md#541---literals)
 <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.2 - Binary Operators](./5---The-Language.md#542---binary-operators)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.2 - Operator Precedence](./5---The-Language.md#542---operator-precedence)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.3 - Binary Operators](./5---The-Language.md#543---binary-operators)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.4 - Unary Operators](./5---The-Language.md#544---unary-operators)
+<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[5.4.5 - Postfix Operators](./5---The-Language.md#545---postfix-operators)
+<br/>
